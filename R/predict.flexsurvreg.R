@@ -251,7 +251,7 @@ predict.flexsurvreg <- function(object,
     res
 }
 
-utils::globalVariables('.id')
+utils::globalVariables(c('.id', 'id'))
 
 tidy_names <- function() {
     tibble::tibble(
